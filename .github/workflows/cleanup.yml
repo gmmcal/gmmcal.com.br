@@ -10,11 +10,9 @@ permissions:
 jobs:
   preview:
     runs-on: ubuntu-26.04
+    if: github.event.pull_request.user.login != 'dependabot[bot]'
     environment:
       name: preview
-    concurrency:
-      group: cleanup
-      cancel-in-progress: false
 
     steps:
       - name: Checkout code
