@@ -31,7 +31,7 @@ jobs:
           ruby-version: 4.0.10
           bundler-cache: true
 
-      - uses: jdx/mise-action@v5.3.0
+      - uses: jdx/mise-action@v5.5.0
         with:
           mise_toml: |
             [tools]
