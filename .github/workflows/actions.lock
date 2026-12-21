@@ -5,7 +5,7 @@ version: 'v0.0.3'
 workflows:
     '.github/workflows/cleanup.yml':
         - 'actions/checkout@v7.0.1'
-        - 'jdx/mise-action@v5.6.0'
+        - 'jdx/mise-action@v5.6.1'
         - 'ruby/setup-ruby@v1.349.0'
         - 'webfactory/ssh-agent@v0.10.0'
     '.github/workflows/codeql.yml':
@@ -28,9 +28,9 @@ dependencies:
         commit: 'sha1-819595899d1cfe1cc8699600736abce75d59edb3'
         owner_id: 9919
         repo_id: 259445878
-    'jdx/mise-action@v5.6.0':
-        ref: 'v5.6.0'
-        commit: 'sha1-138657d3802327733c2c415677eb495ff96a46ca'
+    'jdx/mise-action@v5.6.1':
+        ref: 'v5.6.1'
+        commit: 'sha1-ea69a564b0fc6275e517b0f8e00bb1c5cb3cbedd'
         owner_id: 216188
         repo_id: 738284564
     'ruby/setup-ruby@v1.349.0':
