@@ -155,9 +155,9 @@ __metadata:
   linkType: hard
 
 "@hapi/hoek@npm:^11.0.2, @hapi/hoek@npm:^11.0.7":
-  version: 11.0.7
-  resolution: "@hapi/hoek@npm:11.0.7"
-  checksum: 10c0/39a4a3ae9526ed66509f6d03c6eb43179a2590df6e98443328c966cfa5e7cbb9d340f61fdbe0afe092662d5377d5a611c3303c808fee26a9c9cfd6bd3737dc1c
+  version: 11.0.8
+  resolution: "@hapi/hoek@npm:11.0.8"
+  checksum: 10c0/352ae767657810ba5117538b60654714e679346d3b7b19c28e74ede66c0b13b1ff42d4f15ca77f1e00e16088831482f6191cf362eb55dc7197d9c924a020a7b8
   languageName: node
   linkType: hard
 
