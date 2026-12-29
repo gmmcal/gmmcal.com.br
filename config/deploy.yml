@@ -100,7 +100,7 @@ accessories:
     image: postgres:16
     roles:
       - web
-    port: 5432
+    port: "127.0.0.1:5432:5432"
     env:
       secret:
         - POSTGRES_USER
